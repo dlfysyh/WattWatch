@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="theme_blue_primary">#0284C7</color>
+    <color name="theme_blue_secondary">#475569</color>
+
+    <color name="theme_green_primary">#10B981</color>
+    <color name="theme_green_secondary">#065F46</color>
+
+    <color name="theme_purple_primary">#8B5CF6</color>
+    <color name="theme_purple_secondary">#5B21B6</color>
+
+    <color name="theme_dark_primary">#1E293B</color>
+    <color name="theme_dark_secondary">#0F172A</color>
+</resources>

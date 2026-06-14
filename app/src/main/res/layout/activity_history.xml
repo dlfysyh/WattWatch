@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8FAFC"
+    android:padding="16dp">
+
+    <!-- Header Panel -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Calculation History"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#0F172A"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tap any record to view details, modify parameters, or delete entries."
+        android:textSize="13sp"
+        android:textColor="#64748B"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Placeholder text when database table is completely empty -->
+    <TextView
+        android:id="@+id/tv_empty_history"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="No calculations saved yet.\nGo back and hit 'Calculate &amp; Save'!"
+        android:textSize="16sp"
+        android:textColor="#94A3B8"
+        android:visibility="gone"/>
+
+    <!-- The list view display panel -->
+    <ListView
+        android:id="@+id/lv_history"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#E2E8F0"
+        android:dividerHeight="8dp"
+        android:scrollbars="none"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Back Navigation Button -->
+    <Button
+        android:id="@+id/btn_history_back"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Return to Calculator"
+        android:backgroundTint="#475569"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"/>
+
+</LinearLayout>
